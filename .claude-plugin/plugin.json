@@ -1,0 +1,6 @@
+{
+  "name": "squad",
+  "version": "0.1.0",
+  "description": "Your main thread and subagents as a squad of pixel heroes, live beside the chat",
+  "types": "./types/index.d.ts"
+}
