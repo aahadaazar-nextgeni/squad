@@ -2,6 +2,8 @@
 
 A Claude Code mod that shows your main thread and its subagents as a squad of pixel heroes, live beside the chat. See who is on a mission, what each one is doing right now, and who is waiting on you, without opening each agent by hand.
 
+![Squad running in Claude Code: each subagent as a pixel hero with its task, current tool and time](assets/squad.gif)
+
 ## Install
 
 At the prompt of a Claude Code terminal session:
